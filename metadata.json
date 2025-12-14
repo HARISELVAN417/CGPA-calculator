@@ -1,0 +1,5 @@
+{
+  "name": "Academic CGPA Calculator",
+  "description": "A precise CGPA calculator using a standard credit-weighted grading system. Calculate your semester or cumulative GPA instantly based on course credits and grades.",
+  "requestFramePermissions": []
+}
